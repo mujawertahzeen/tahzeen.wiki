@@ -1,5 +1,5 @@
 
-[8:52 AM, 4/4/2022] Radhika: Find the power requirements to run the equipment's given in the question.
+ Find the power requirements to run the equipment's given in the question.
 
 1.] Three Servo Motors (Tower Pro SG-90).
 
